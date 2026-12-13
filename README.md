@@ -1,4 +1,4 @@
-> **Moved:** This repository has been consolidated and rewritten in Rust into [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers/tree/main/crates/mac-messages-mcp) and is now archived.
+> **Archived:** This macOS-only repository is retired and no longer maintained. Active OS-agnostic MCP servers live in [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers).
 
 # Mac Messages MCP
 
