@@ -1,3 +1,5 @@
+> **Moved:** This repository has been consolidated and rewritten in Rust into [`romanvrable/mcp-servers`](https://github.com/romanvrable/mcp-servers/tree/main/crates/mac-messages-mcp) and is now archived.
+
 # Mac Messages MCP
 
 A Python bridge for interacting with the macOS Messages app using MCP (Multiple Context Protocol). 
